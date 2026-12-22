@@ -1,6 +1,5 @@
 public class Main {
     public static void main(String[] args) {
-        //array for 5 products
         Product[] products = new Product[5];
 
         products[0] = new Product();
